@@ -1,78 +1,128 @@
 # Abigail Sylvie
-### `AI/ML · Cloud · Cybersecurity . Digital Transformation Advocate`
 
-> Building at the intersection of **technology and inclusion**  one commit at a time.  
-> Exploring NLP, AWS. Advocate for women in tech.
+### AI/ML Engineer · Cloud Computing · Digital Public Infrastructure
 
----
-
-###  Quick Map
-
-| | |
-|---|---|
-|  Currently exploring | NLP · AWS Cloud · Cybersecurity |
-|  Diving deeper into | Machine Learning · Digital Public Infrastructure |
-|  Ask me about | Open source contribution, Women in Tech, Cloud fundamentals |
-|  Open to | Collaborations · Mentorship · Community projects |
-|  Reach me at | abigailsylvie78@gmail.com |
+Building AI and data-driven systems focused on healthcare, public infrastructure, and digital inclusion.
 
 ---
 
-### 🛠️Tech Stack
+## About Me
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-1D9E75?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-444441?style=flat-square&logo=javascript&logoColor=white)
-![C](https://img.shields.io/badge/C-185FA5?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-185FA5?style=flat-square&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-854F0B?style=flat-square&logo=php&logoColor=white)
+I'm an AI/ML engineer interested in how intelligent systems can improve healthcare access, public infrastructure, and underserved communities.
 
-**Frameworks & Libraries**  
-![Django](https://img.shields.io/badge/Django-3C3489?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3C3489?style=flat-square&logo=flask&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-854F0B?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-854F0B?style=flat-square&logo=pandas&logoColor=white)
+My work explores:
 
-**Cloud & Tools**  
-![AWS](https://img.shields.io/badge/AWS-A32D2D?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0F6E56?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-185FA5?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-A32D2D?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-185FA5?style=flat-square&logo=css3&logoColor=white)
+* Applied Machine Learning
+* NLP & Retrieval Systems
+* Knowledge Graphs & GraphRAG
+* Cloud-based AI Infrastructure
+* Digital Public Infrastructure (DPI)
+
+I enjoy building systems that combine technical depth with real-world impact.
 
 ---
 
-### 📊 GitHub Stats
+## Featured Projects
+
+### African AI Policy Knowledge Graph
+
+GraphRAG-powered platform analyzing AI policies across 54 African countries using knowledge graphs and retrieval systems.
+
+**Tech:** Neo4j · FastAPI · Python · GraphRAG
+
+🔗 Article:
+https://medium.com/@abigailsylvie78/54-countries-16-ai-policies-we-built-a-tool-to-close-the-gap-african-ai-policy-knowledge-graph-ac8a014f6ade
+
+---
+
+### Health NGO Beneficiary Tracker
+
+Digital platform designed to help NGOs manage beneficiary records, reporting workflows, and operational transparency.
+
+**Tech:** Django · MySQL · AWS
+
+---
+
+### Generative AI for Log Intelligence
+
+Exploration of how LLMs can interact with operational logs for smarter observability and infrastructure monitoring.
+
+**Tech:** Python · LLMs · Cloud Infrastructure
+
+🔗 Article:
+https://medium.com/@abigailsylvie78/what-happens-when-logs-meet-generative-ai-29df5b188ac6
+
+---
+
+### BioGraphRAG
+
+Knowledge graph-based retrieval system for biographical information exploration and contextual search.
+
+**Tech:** Python · NLP · Knowledge Graphs
+
+🔗 Article:
+https://medium.com/@abigailsylvie78/i-scored-0-on-kaggle-then-i-built-biographrag-6f7426b73988
+
+---
+
+## Writing & Insights
+
+I regularly write about:
+
+* AI systems
+* Knowledge graphs
+* Cloud infrastructure
+* Digital public infrastructure
+* AI governance
+* Social impact technology
+
+Recent writings:
+
+* African AI Policy Knowledge Graph
+* BioGraphRAG
+* Generative AI & Observability
+
+---
+
+## Community & Leadership
+
+* Speaker at AI and machine learning community events
+* Contributor to women-in-tech and AI communities
+* Interested in collaborative research and open-source initiatives
+
+---
+
+## Tech Stack
+
+### Core Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square\&logo=neo4j\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+
+---
+
+## GitHub Stats
 
 <p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abigailsylvie&show_icons=true&theme=default&hide_border=true&title_color=1D9E75&icon_color=1D9E75" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=abigailsylvie&layout=compact&hide_border=true&title_color=1D9E75" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abigailsylvie&show_icons=true&hide_border=true" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abigailsylvie&hide_border=true&ring=1D9E75&fire=1D9E75&currStreakLabel=1D9E75" />
-</p>
-
 ---
 
-<!--### 🏆 Profile Trophy
+## Connect
 
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=abigailsylvie&theme=flat&no-frame=true&column=6" />
-</p>-->
-
----
-
-### Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abigailsylvie-185FA5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/abigailsylvie)
-[![Twitter](https://img.shields.io/badge/Twitter-@abigail78500301-444441?style=flat-square&logo=twitter)](https://twitter.com/abigail78500301)
-[![Email](https://img.shields.io/badge/Email-abigailsylvie78@gmail.com-1D9E75?style=flat-square&logo=gmail)](mailto:abigailsylvie78@gmail.com)
+* Portfolio: https://abigailsylvie.github.io/portfolio/
+* LinkedIn: https://www.linkedin.com/in/abigailsylvie
+* Medium: https://medium.com/@abigailsylvie78
+* Email: [abigailsylvie78@gmail.com](mailto:abigailsylvie78@gmail.com)
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abigailsylvie&label=Profile+views&color=1D9E75&style=flat-square" />
+  <i>"Technology is most powerful when it creates access and opportunity."</i>
 </p>
-
-<p align="center"><i>"Technology is most powerful when it includes everyone."</i></p>
