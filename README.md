@@ -1,128 +1,90 @@
-# Abigail Sylvie
+<!-- Banner -->
+<div align="center">
+  
+#  Abigail Sylvie  
+### AI Engineer • Researcher • Open Source  
 
-### AI/ML Engineer · Cloud Computing · Digital Public Infrastructure
+Building AI solutions for healthcare, education, and social impact.  
 
-Building AI and data-driven systems focused on healthcare, public infrastructure, and digital inclusion.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abigailsylvie/) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=firefox&logoColor=white)](https://abigailsylvie.github.io/portfolio/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abigailsylvie78@gmail.com)  
 
----
-
-## About Me
-
-I'm an AI/ML engineer interested in how intelligent systems can improve healthcare access, public infrastructure, and underserved communities.
-
-My work explores:
-
-* Applied Machine Learning
-* NLP & Retrieval Systems
-* Knowledge Graphs & GraphRAG
-* Cloud-based AI Infrastructure
-* Digital Public Infrastructure (DPI)
-
-I enjoy building systems that combine technical depth with real-world impact.
 
 ---
 
-## Featured Projects
+</div>
 
-### African AI Policy Knowledge Graph
+##  About Me
+I'm an AI engineer passionate about building technology that solves real-world problems.  
+My interests span **Healthcare AI**, **Machine Learning**, **Cloud Computing**, and **Open Source**.  
 
-GraphRAG-powered platform analyzing AI policies across 54 African countries using knowledge graphs and retrieval systems.
-
-**Tech:** Neo4j · FastAPI · Python · GraphRAG
-
-🔗 Article:
-https://medium.com/@abigailsylvie78/54-countries-16-ai-policies-we-built-a-tool-to-close-the-gap-african-ai-policy-knowledge-graph-ac8a014f6ade
+Beyond coding, I'm leader of **AfriTechElles**, a community helping more women discover opportunities in technology.  
+I enjoy reading research papers, experimenting with new ideas, and turning them into practical applications.  
 
 ---
 
-### Health NGO Beneficiary Tracker
+<!--## 🚀 Selected Work
 
-Digital platform designed to help NGOs manage beneficiary records, reporting workflows, and operational transparency.
-
-**Tech:** Django · MySQL · AWS
-
----
-
-### Generative AI for Log Intelligence
-
-Exploration of how LLMs can interact with operational logs for smarter observability and infrastructure monitoring.
-
-**Tech:** Python · LLMs · Cloud Infrastructure
-
-🔗 Article:
-https://medium.com/@abigailsylvie78/what-happens-when-logs-meet-generative-ai-29df5b188ac6
+### 🩺 Health NGO Beneficiary Tracker  
+An AI-powered platform designed to simplify beneficiary management and reporting for NGOs.  
+**Stack:** `Python • Supabase • PostgreSQL • AI`  
 
 ---
 
-### BioGraphRAG
-
-Knowledge graph-based retrieval system for biographical information exploration and contextual search.
-
-**Tech:** Python · NLP · Knowledge Graphs
-
-🔗 Article:
-https://medium.com/@abigailsylvie78/i-scored-0-on-kaggle-then-i-built-biographrag-6f7426b73988
+### 🌍 AfriTechElles  
+A community supporting women in technology through learning, mentorship, and collaboration.  
 
 ---
 
-## Writing & Insights
+### 📚 AI Research Notes  
+A growing collection of paper summaries, experiments, and implementations from my AI learning journey.  
 
-I regularly write about:
+--->
 
-* AI systems
-* Knowledge graphs
-* Cloud infrastructure
-* Digital public infrastructure
-* AI governance
-* Social impact technology
 
-Recent writings:
-
-* African AI Policy Knowledge Graph
-* BioGraphRAG
-* Generative AI & Observability
-
----
-
-## Community & Leadership
-
-* Speaker at AI and machine learning community events
-* Contributor to women-in-tech and AI communities
-* Interested in collaborative research and open-source initiatives
-
----
+## 🔬 Research Interests
+- Healthcare AI  
+- Medical Image Analysis  
+- Retrieval-Augmented Generation (RAG)  
+- Knowledge Graphs  
+- Large Language Models  
+- AI for Social Good  
 
 ## Tech Stack
 
-### Core Technologies
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)  
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square\&logo=neo4j\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+**AI Frameworks**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)  ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)  ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)  
+
+**Cloud & DevOps**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)  
+
+**Databases**  
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)  
 
 ---
 
-## GitHub Stats
+## Currently
+- Reading research papers  
+- Learning Cloud technologies  
+- Contributing to Open Source  
+- Building AI applications  
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abigailsylvie&show_icons=true&hide_border=true" />
+---
+
+## 📊 GitHub Insights
+<p align="center">
+   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=abigailsylvie&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=abigailsylvie&theme=default" />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abigailsylvie&theme=radical" alt="GitHub Streak" />
 </p>
 
----
 
 ## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abigailsylvie/) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=firefox&logoColor=white)](https://abigailsylvie.github.io/portfolio/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abigailsylvie78@gmail.com)  
 
-* Portfolio: https://abigailsylvie.github.io/portfolio/
-* LinkedIn: https://www.linkedin.com/in/abigailsylvie
-* Medium: https://medium.com/@abigailsylvie78
-* Email: [abigailsylvie78@gmail.com](mailto:abigailsylvie78@gmail.com)
 
----
-
-<p align="center">
-  <i>"Technology is most powerful when it creates access and opportunity."</i>
-</p>
+- [Portfolio](#)  
+- [Email](mailto:your@email.com)  
