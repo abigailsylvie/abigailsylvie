@@ -50,13 +50,13 @@ I am currently specializing in **computer vision** and looking for a **junior Ma
       <h3>AfriTechElles Chatbot</h3>
       <p>Retrieval-augmented chatbot that answers questions about a community's programs using vector search and an LLM.</p>
       <p><b>Stack:</b> LangChain, Pinecone, FastAPI</p>
-      <p><a href="https://github.com/abigailsylvie/chatbot_afritechelles">Code</a></p>
+      <p><a href="https://github.com/abigailsylvie/chatbot_afritechelles.git">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>BioGraphRAG</h3>
       <p>Biomedical question answering that combines a knowledge graph with retrieval-augmented generation.</p>
       <p><b>Stack:</b> Python, Knowledge Graphs, RAG</p>
-      <p><a href="LINK_TO_REPO">Code</a> · <a href="https://medium.com/@abigailsylvie78/i-scored-0-on-kaggle-then-i-built-biographrag-6f7426b73988">Write-up</a></p>
+      <p><a href="https://github.com/abigailsylvie/biographrag.git">Code</a> · <a href="https://medium.com/@abigailsylvie78/i-scored-0-on-kaggle-then-i-built-biographrag-6f7426b73988">Write-up</a></p>
     </td>
   </tr>
 </table>
