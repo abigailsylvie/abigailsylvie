@@ -32,7 +32,7 @@ I am currently specializing in **computer vision** and looking for a **junior Ma
       <h3>MediPredict AI</h3>
       <p>Diagnostic-support prototype that predicts 5 conditions (diabetes, heart disease, lung cancer, Parkinson's, thyroid) and includes a plain-language health chatbot.</p>
       <p><b>Method:</b> XGBoost and scikit-learn, 5-fold cross-validation<br/>
-      <b>Result:</b> [add best F1 / accuracy]<br/>
+      <b>Result:</b><br/>
       <b>Deployed with:</b> FastAPI, Streamlit, Docker</p>
       <p><a href="LINK_TO_REPO">Code</a> · <a href="LINK_TO_DEMO">Live demo</a></p>
     </td>
